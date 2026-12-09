@@ -37,6 +37,7 @@ nib skills
 | [`differential-fuzz-and-invariants`](skills/differential-fuzz-and-invariants/SKILL.md) | Write stateful invariant and differential tests to uncover multi-step edge cases |
 | [`claim-validation-gate`](skills/claim-validation-gate/SKILL.md) | Four mandatory checks every finding must pass before writeup or disclosure |
 | [`patch-and-regression-proof`](skills/patch-and-regression-proof/SKILL.md) | Verify minimal fixes fail the exploit PoC while keeping honest behavior intact |
+| [`critical-hunt-fork-poc`](skills/critical-hunt-fork-poc/SKILL.md) | Verify critical findings on live-state forks against deployed source and real entry points with an honest control |
 | [`disclosure-report-pack`](skills/disclosure-report-pack/SKILL.md) | Package verified reproduction steps, exact affected commits, impact bounds, and remediation guidance |
 
 ## Validation
