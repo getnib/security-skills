@@ -32,7 +32,7 @@ nib skills
 | --- | --- |
 | [`scope-and-pin`](skills/scope-and-pin/SKILL.md) | Verify authorized scope, official release commit pin, defaults, and private output paths |
 | [`attack-surface-map`](skills/attack-surface-map/SKILL.md) | Enumerate external entry points, trust boundaries, privilege transitions, and state invariants before auditing |
-| [`hunt-with-swarm`](skills/hunt-with-swarm/SKILL.md) | Coordinate parallel `nib run -d` workers across disjoint components and track refutations |
+| [`hunt-with-swarm`](skills/hunt-with-swarm/SKILL.md) | Coordinate parallel `nib run -d` or `.nib/bin/swarm` workers with For-You feeds, refutations, and context curation |
 | [`investigate-source-slice`](skills/investigate-source-slice/SKILL.md) | Trace one assigned source slice from input through callers, guards, and downstream impact |
 | [`adversarial-challenge`](skills/adversarial-challenge/SKILL.md) | Independently refute candidate bugs across reachability, defaults, and mitigations before PoC work |
 | [`check-design-history`](skills/check-design-history/SKILL.md) | Read git history, tests, docs, and known-issues lists to distinguish intended design from real bugs |
